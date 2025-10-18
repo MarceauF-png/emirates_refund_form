@@ -1,0 +1,120 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  font-family: sans-serif;
+  background-color: #fdfdfd;
+  padding: 20px;
+  font-size: 15px;
+}
+.main-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.main-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.title-information {
+  text-align: center;
+}
+.blocks-refund-form {
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+.block-style {
+  width: 650px;
+  margin: 0 auto;
+  box-shadow: 83px 10px 90px 36px rgba(0, 0, 0, 0.1),
+    0px 10px 15px -3px rgba(0, 0, 0, 0.1);
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 10px;
+}
+label,
+input {
+  margin-top: 10px;
+}
+.refund-information input[type="checkbox"] {
+  width: 30px;
+  height: 20px;
+}
+input[type="text"] {
+  width: 300px;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+}
+.find-your-booking input[type="text"]:hover {
+  box-shadow: -1px 1px 51px 6px rgba(0, 0, 0, 0.24);
+  border-color: red;
+}
+select,
+option {
+  width: 200px;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+}
+.personal-details input[type="text"] {
+  width: 200px;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+}
+.personal-details input[type="email"] {
+  width: 300px;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+}
+.personal-details input[type="text"]:hover {
+  box-shadow: -1px 1px 51px 6px rgba(0, 0, 0, 0.24);
+  border-color: red;
+}
+.personal-details input[type="email"]:hover {
+  box-shadow: -1px 1px 51px 6px rgba(0, 0, 0, 0.24);
+  border-color: red;
+}
+.country-code {
+  width: 150px;
+}
+.request-type input[type="checkbox"] {
+  display: flex;
+  align-items: center;
+  width: 30px;
+  height: 20px;
+  margin: 15px;
+}
+.border {
+  border: 1px solid;
+  padding: 10px;
+  border-radius: 5px;
+  margin-top: 15px;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px,
+    rgba(0, 0, 0, 0.3) 0px 30px 60px -30px,
+    rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+}
+.confirm-data {
+  width: 650px;
+  margin: 0 auto;
+  padding: 20px;
+}
+button {
+  width: 200px;
+  display: block;
+  margin: 0 auto;
+  margin-top: 20px;
+  padding: 25px;
+  background-color: crimson;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px,
+    rgba(0, 0, 0, 0.3) 0px 30px 60px -30px,
+    rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+  border-radius: 10px;
+}

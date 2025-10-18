@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!doctype html>
+<!--https://www.emirates.com/be/english/help/forms/refund-request/-->
+<html lang="en">
+
+<head>
+  <title>refund-form</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="main-wrapper">
+    <header>
+      <div class="title-information">
+        <h1>Request a refund</h1>
+        <p>Complete our form to request a refund for flights or related<br>services, such as lounge access or excess baggage.</p>
+      </div>
+    </header>
+    <main>
+      <div class="blocks-refund-form">
+        <div class="main-container">
+          <section class="refund-information block-style">
+            <article>
+              <h2>Important Information</h2>
+              <p>You can request a refund by completing our form. We will process the refund according to the rules of your fare at the time you bought your ticket.</p>
+              <p>You may use this form for refund of taxes if applicable, after completing your journey to avoid cancellation of the unused portion of your journey.</p>
+              <p>If your ticket is issued by a travel agent please contact the agent for a refund.</p>
+              <p>If you are resigned staff, you can request a refund by completing our form.</p>
+            </article>
+          </section>
+        </div>
+        <form>
+          <div class="blocks-refund-form ">
+            <section class="before-form-information block-style">
+              <article>
+                <h3>Before you complete the form Ⓘ</h3>
+                <hr>
+                <input type="checkbox" id="fare-conditions" name="fare-conditions" value="fare-conditions" required>
+                <label for="fare-conditions">I understand the fare conditions for my Emirates ticket or the service as advised at the time of purchase.</label>
+              </article>
+              <article>
+                <input type="checkbox" id="cancelled-booking" name="cancelled-booking" value="cancelled-booking" required>
+                <label for="cancelled-booking">I understand that by requesting a refund my entire booking will be cancelled.</label>
+              </article>
+              <article>
+                <input type="checkbox" id="expired-miles" name="expired-miles" value="expired-miles" required>
+                <label for="expired-miles">I understand that by requesting a refund, any expired Skywards Miles I used to pay for my ticket won't be credited back to my account. This refund will be carried out at Skywards’ discretion.</label>
+              </article>
+              <article>
+                <input type="checkbox" id="reverse-process" name="reverse-process" value="reverse-process" required>
+                <label for="reverse-process">I understand that I will not be able to reverse the process once I have submitted this request.</label>
+              </article>
+            </section>
+            <section class="find-your-booking block-style">
+              <article>
+                <h3>Let's find your booking Ⓘ</h3>
+                <hr>
+                <input type="text" id="booking-reference" name="booking-reference" placeholder="Booking reference (optional)">
+                <input type="text" id="departure-date" name="departure-date" placeholder="MM DD YYYY">
+                <input type="text" id="departure-airport" name="departure-airport" placeholder="Departure airport">
+                <input type="text" id="arrival-airport" name="arrival-airport" placeholder="Arrival airport">
+              </article>
+            </section>
+            <section class="personal-details block-style">
+              <article>
+                <h3>Your personal details</h3>
+                <hr>
+                <select id="title" name="title" required>
+                  <option value="" disabled selected>Select a title</option>
+                  <option value="miss">Miss</option>
+                  <option value="mr">Mr</option>
+                  <option value="mrs">Mrs</option>
+                  <option value="ms">Ms</option>
+                  <option value="undisclosed">Undisclosed</option>
+                </select>
+                <input type="text" id="fname" name="fname" placeholder="First name" required>
+                <input type="text" id="lname" name="lname" placeholder="Last name" required>
+                <input type="email" id="email" name="email" placeholder="Email" required>
+                <input type="email" id="confirm-email" name="confirm-email" placeholder="Confirm email" required>
+                <select id="phone-type" name="phone-type" required>
+                  <option value="" disabled selected>Phone type</option>
+                  <option value="home">Home</option>
+                  <option value="mobile">Mobile</option>
+                  <option value="business">Business</option>
+                </select>
+                <label for="country-code"></label>
+                <select id="country-code" name="country-code" required class="country-code">
+                  <option value="" disabled selected>Country code</option>
+                </select>
+                <input type="text" id="area-code" name="area-code" placeholder="Area code" required class="area-code">
+                <input type="text" id="phone-number" name="phone-number" placeholder="Phone number" required>
+                <input type="text" id="skywards-number" name="skywards-number" placeholder="Emirates Skywards number (optional)">
+                <input type="text" id="rewards-number" name="rewards-number" placeholder="Business Rewards number (optional)">
+              </article>
+            </section>
+            <section class="request-type block-style">
+              <article>
+                <h3>Select your refund request type</h3>
+                <hr>
+                <p>What product are you requesting a refund for?</p>
+                <div class="border">
+                  <input type="checkbox" id="unused-ticket" name="unused-ticket" value="unused-ticket">
+                  <label for="unused-ticket">Fully unused ticket</label>
+                </div>
+                <div class="border">
+                  <input type="checkbox" id="partially-used-ticket" name="partially-used-ticket" value="partially-used-ticket" required>
+                  <label for=partially-used-ticket>Partially used ticket</label>
+                </div>
+                <div class="border">
+                  <input type="checkbox" id="downgrade" name="downgrade" value="downgrade">
+                  <label for="downgrade">Downgrade</label>
+                </div>
+                <div class="border">
+                  <input type="checkbox" id="skywards-business" name="skywards-business" value="skywards-business">
+                  <label for="visa-deposit">Skywards Miles or Business Rewards Points redemption</label>
+                </div>
+                <div class="border">
+                  <input type="checkbox" id="visa-deposit" name="visa-deposit" value="visa-deposit">
+                  <label for="visa-deposit">Visa deposit</label>
+                </div>
+                <div class="border">
+                  <input type="checkbox" id="seat-selection" name="seat-selection" value="seat-selection">
+                  <label for="seat-selection">Seat selection</label>
+                </div>
+                <div class="border">
+                  <input type="checkbox" id="lounge-access" name="lounge-access" value="lounge-access">
+                  <label for="lounge-access">Paid lounge access</label>
+                </div>
+                <div class="border">
+                  <input type="checkbox" id="dubai-experience" name="dubai-experience" value="dubai-experience">
+                  <label for="dubai-experience">Dubai Experience refund</label>
+                </div>
+                <div class="border">
+                  <input type="checkbox" id="excess-baggage" name="excess-baggage" value="excess-baggage">
+                  <label for="excess-baggage">Excess baggage</label>
+                </div>
+              </article>
+            </section>
+            <section class="ticket-details block-style">
+              <article>
+                <h3>Ticket or EMD details Ⓘ</h3>
+                <hr>
+                <input type="text" id="document-number" name="document-number" placeholder="Ticket or document number">
+                <input type="text" id="passenger-name" name="passenger-name" placeholder="Name of passenger">
+              </article>
+            </section>
+            <section class="payment block-style">
+              <article>
+                <h3>Payment</h3>
+                <hr>
+                <p>How did you pay?</p>
+                <input type="checkbox" id="contact-centre" name="contact-centre" value="contact-centre" required>
+                <label for=contact-centre>Emirates contact centre</label>
+                <input type="checkbox" id="ticket-office" name="ticket-office" value="ticket-office" required>
+                <label for=ticket-office>Emirates ticket office</label>
+                <input type="checkbox" id="emirates-website" name="emirates-website" value="emirates-website" required>
+                <label for="emirates-website">emirates.com</label>
+                <input type="checkbox" id="travel-agent" name="travel-agent" value="travel-agent" required>
+                <label for="travel-agent">Travel Agent</label>
+                <input type="text" id="issue-ticket" name="issue-ticket" placeholder="Departure or ticket issue country">
+                <input type="text" id="how-pay" name="how-pay" placeholder="How did you pay?" disabled>
+              </article>
+            </section>
+            <section class="confirm-data">
+              <article>
+                <input type="checkbox" id="data-correct" name="data-correct" value="dubai-correct">
+                <label for="data-correct">I confirm that all the details I have entered are correct.</label>
+                <p>For more information on how we store and use your personal data, please see our privacy policy(Opens link in the same tab).</p>
+                <button type="submit">Submit</button>
+              </article>
+            </section>
+          </div>
+        </form>
+    </main>
+  </div>
+</body>
+
+</html>
+    
+  </body>
+  
+</html>
